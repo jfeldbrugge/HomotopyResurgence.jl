@@ -10,7 +10,7 @@ HomotopyResurgence.jl evaluates the Stokes constants of oscillatory integrals
 \Psi(k) = \left(\frac{k}{2\pi i}\right)^{d/2} \int_{\mathbb{R}^d} e^{i k f(\boldsymbol{x})}\, \mathrm{d}\boldsymbol{x}
 ```
 
-with a polynomial exponent $f$. The Stokes constants decide how the asymptotic series of the saddle points see each other in the Borel plane, and with them which saddle points contribute to the integral. Computing them from the divergent tails of the series, or from the intersections of steepest descent manifolds in $\mathbb{C}^d$, is costly. The package takes a different route: it starts from an integral whose Stokes constants are known, deforms it into the integral of interest and keeps track of the Stokes constants along the way. This page summarises the method of *Stokes Constants through Homotopy* (Aniceto, Feldbrugge and Howls, 2026).
+with a polynomial exponent $f$. The Stokes constants decide how the asymptotic series of the saddle points see each other in the Borel plane, and with them which saddle points contribute to the integral. Computing them from the divergent tails of the series, or from the intersections of steepest descent manifolds in $\mathbb{C}^d$, is costly. The package takes a different route: it starts from an integral whose Stokes constants are known, deforms it into the integral of interest and keeps track of the Stokes constants along the way. This page summarises the method of *A Farewell to Series: Computing Stokes Constants by Homotopy* (Aniceto, Feldbrugge and Howls, 2026).
 
 ## Stokes constants and the Borel plane
 

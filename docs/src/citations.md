@@ -4,12 +4,12 @@ CurrentModule = HomotopyResurgence
 
 # Citations
 
-This code accompanies the publication *Stokes Constants through Homotopy*, by Inês Aniceto, Job Feldbrugge and Christopher J. Howls, 2026 (arXiv link to follow). When using the code in your work, please cite the paper:
+This code accompanies the publication *A Farewell to Series: Computing Stokes Constants by Homotopy*, by Inês Aniceto, Job Feldbrugge and Christopher J. Howls, 2026 (arXiv link to follow). When using the code in your work, please cite the paper:
 
 ```
 @article{AnicetoFeldbruggeHowls2026,
     author = {Aniceto, In{\^e}s and Feldbrugge, Job and Howls, Christopher J.},
-    title = {Stokes Constants through Homotopy},
+    title = {A Farewell to Series: Computing Stokes Constants by Homotopy},
     year = {2026},
     note = {arXiv identifier to follow},
 }
